@@ -2,6 +2,22 @@
 
 A modern, static web application for the **International Islamic University Islamabad (IIUI)** gym management. Built with HTML, CSS, and JavaScript with Firebase as the backend. Deployable on **GitHub Pages** and **Render**.
 
+## 📸 Screenshots
+
+Real screens from the running site:
+
+![Home](docs/screenshots/home.svg)
+
+*Home — Forge Your Strength landing page.*
+
+![Membership plans](docs/screenshots/plans.svg)
+
+*Membership plans.*
+
+![Dashboard](docs/screenshots/dashboard.svg)
+
+*Member dashboard.*
+
 ---
 
 ## 🔥 Live Features
